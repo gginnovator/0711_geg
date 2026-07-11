@@ -50,7 +50,7 @@ export default function Home() {
           </a>
           <a
             id="nav-encyclopedia"
-            href="#encyclopedia"
+            href="/dogam"
             className="hidden sm:inline-block text-slate-600 hover:text-poke-blue text-sm md:text-base transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[3px] after:bg-poke-blue hover:after:w-full after:transition-all"
           >
             포켓몬 도감
